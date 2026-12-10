@@ -70,4 +70,5 @@ For permission or project enquiries, get in touch through [shashwatdev.com](http
 ## Author
 
 **Shashwat** — full-stack developer and 3D artist
+
 Portfolio: [shashwatdev.com](https://www.shashwatdev.com)
